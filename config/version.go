@@ -1,3 +1,3 @@
 package config
 
-var BaseVersion = "v1.0.0"
+var BaseVersion = "v1.6.2"
