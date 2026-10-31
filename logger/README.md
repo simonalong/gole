@@ -9,10 +9,15 @@ import (
 )
 
 func main() {
-    logger.Debug("hello %v", "debug")
-    logger.Info("hello %v", "info")
-    logger.Warn("hello %v", "warn")
-    logger.Error("hello %v", "error")
+    logger.Debug("hello debug")
+    logger.Info("hello info")
+    logger.Warn("hello warn")
+    logger.Error("hello error")
+
+	logger.Debugf("hello %s", "debug")
+	logger.Infof("hello %s", "info")
+	logger.Warnf("hello %s", "warn")
+	logger.Errorf("hello %s", "error")
 }
 ```
 配置
@@ -113,8 +118,9 @@ func TestLoggerColor(t *testing.T) {
 }
 ```
 
-效果
+效果<br/>
 ![color.png](color.png)
-grafana也支持颜色
+
+grafana也支持颜色<br/>
 ![grafana.png](grafana.png)
 ![grafana2.png](grafana2.png)
